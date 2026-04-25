@@ -1,0 +1,244 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+.nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+}
+
+.contact-container {
+  padding: 50px;
+  background: #f7f7f7;
+}
+
+.card-input-contact{
+ 
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.66);
+  
+}
+.card-contact-post {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.35);
+  padding: 10px 10px;
+}
+
+.msg-heading {
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #000000;
+  margin-bottom: 10px;
+}
+
+.submitForm input,
+.submitForm textarea {
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  transition: all 0.3s ease;
+}
+
+.submitForm:focus,
+textarea:focus, input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.2);
+}
+
+.input-contact {
+  display: flex;
+  gap: 10px;
+}
+
+.row input {
+  width: 100%;
+}
+
+.submitButton {
+  background: linear-gradient(135deg, #20b15a, #0ea44b);
+  color: white;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #17994d;
+}
+
+/* IMPORTANT: parent must be relative */
+.services-dropdown {
+  position: relative;
+  
+}
+
+/* Main dropdown */
+.services-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  list-style: none;     /* ⭐ removes bullets */
+
+  background: rgb(255, 255, 255);
+  padding: 8px 2px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+  width: max-content;      /* ⭐ KEY LINE */
+  white-space: nowrap;     /* prevent text break */
+  z-index: 1000;
+  text-align: left;
+}
+
+/* Mobile click */
+@media (max-width: 991px) {
+  .show-mobile {
+    display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  background: rgb(255, 255, 255);
+  padding: 8px 2px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+
+  width: max-content;      /* ⭐ KEY LINE */
+  white-space: nowrap;     /* prevent text break */
+  z-index: 1000;
+  }
+}
+
+/* SHOW on hover */
+.services-dropdown:hover .services-menu {
+  display: block;
+}
+
+
+/* Submenu parent */
+.submenu-parent {
+  padding: 12px 20px;
+  white-space: nowrap;
+  position: relative;
+}
+
+/* Submenu hidden */
+.submenu {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 100%;
+
+  background: rgb(255, 255, 255);
+  padding: 8px 8px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: left;
+
+  width: max-content;    /* ⭐ auto adjust */
+  white-space: nowrap;
+}
+
+
+.dropdown-link {
+  display: block;
+  
+  text-decoration: none;
+  color: black;
+}
+/* Show submenu */
+.submenu-parent:hover .submenu {
+  display: block;
+}
+
+/* Hover effects */
+.submenu-parent:hover,
+.submenu li:hover {
+  background-color: #f1f1f1;
+}
+
+.submenu li {
+  padding: 8px 8px;
+  list-style: none;
+}
+
+
+/* Mobile click */
+@media (max-width: 701px) {
+  .show-mobile {
+    display: block;
+    position: absolute; /* important */
+    box-shadow: none;
+    border: none;
+
+  }
+}
+
+/* code for GST Registration */
+
+.gst-heading{
+  text-align: left;
+ font-size: x-large;
+}
+
+.gst-p{
+  text-align: left;
+}
+
+.container-list {
+  padding-left: 30px;
+  margin-left: 10;
+  text-align: left;
+}
+
+/* code for GST Registration */
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
