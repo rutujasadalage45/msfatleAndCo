@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d616ed5d.css",
+    "main.js": "/static/js/main.b573f510.js",
+    "static/js/453.97990788.chunk.js": "/static/js/453.97990788.chunk.js",
+    "static/media/contactUs5.png": "/static/media/contactUs5.bc122e70cf43e3892f2b.png",
+    "static/media/ESIC_Reg.png": "/static/media/ESIC_Reg.880168ea9fb01ef4ad8a.png",
+    "static/media/udyam_reg.png": "/static/media/udyam_reg.08c46ab9f67f7db6187b.png",
+    "static/media/PF_reg.png": "/static/media/PF_reg.1f0256024f2750146cf3.png",
+    "static/media/CA_logo.png": "/static/media/CA_logo.be3320091c735619450f.png",
+    "static/media/contact6.png": "/static/media/contact6.a75ebbe1428d46282496.png",
+    "static/media/home2.png": "/static/media/home2.ddf6927c841579e59b4d.png",
+    "static/media/GSTReg1.png": "/static/media/GSTReg1.ff8e6a3a05ee929565c9.png",
+    "static/media/about4.png": "/static/media/about4.296b2901a4ee08145719.png",
+    "index.html": "/index.html",
+    "main.d616ed5d.css.map": "/static/css/main.d616ed5d.css.map",
+    "main.b573f510.js.map": "/static/js/main.b573f510.js.map",
+    "453.97990788.chunk.js.map": "/static/js/453.97990788.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d616ed5d.css",
+    "static/js/main.b573f510.js"
+  ]
+}
