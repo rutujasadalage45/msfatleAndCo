@@ -1,6 +1,6 @@
 import React from "react";
 
-import contactImg from "../resources/PF_reg.png"; // your image
+import contactImg from "../../../resources/PF_reg.png"; // your image
 
 export default function PFRegistration() {
   return (

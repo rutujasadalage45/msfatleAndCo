@@ -13,10 +13,10 @@ import Home from "./pages/Home";
 import Footer from "./pages/Footer";
 import AboutUs from "./pages/AboutUs";
 import Contact from "./pages/Contact";
-import GSTRegistration from "./pages/GSTRegistration.js";
-import UdyamRegistration from "./pages/UdyamRegistration.js";
-import PFRegistration from "./pages/PFRegistration.js";
-import ESIC_Registration from "./pages/ESIC_Registration.js";
+import GSTRegistration from "./pages/services/business_reg/GSTRegistration.js";
+import UdyamRegistration from "./pages/services/business_reg/UdyamRegistration.js";
+import PFRegistration from "./pages/services/business_reg/PFRegistration.js";
+import ESIC_Registration from "./pages/services/business_reg/ESIC_Registration.js";
 
 function App() {
   return (

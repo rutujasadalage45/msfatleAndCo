@@ -1,6 +1,6 @@
 import React from "react";
 
-import contactImg from "../resources/GSTReg1.png"; // your image
+import contactImg from "../../../resources/GSTReg1.png"; // your image
 
 export default function GSTRegistration() {
   return (

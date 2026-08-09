@@ -1,5 +1,5 @@
 import React from "react";
-import contactImg from "../resources/udyam_reg.png"; // your image
+import contactImg from "../../../resources/udyam_reg.png"; // your image
 
 export default function UdyamRegistration() {
   return (

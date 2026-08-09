@@ -1,6 +1,6 @@
 import React from "react";
 
-import contactImg from "../resources/ESIC_Reg.png"; // your image
+import contactImg from "../../../resources/ESIC_Reg.png"; // your image
 
 export default function ESIC_Registration() {
   return (
